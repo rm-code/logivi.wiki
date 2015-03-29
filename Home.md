@@ -1,6 +1,6 @@
 LoGiVi is a git-repository visualisation tool inspired by [Gource](https://code.google.com/p/gource/). It was written from scratch using [Lua](http://www.lua.org/) and the [LÖVE](https://love2d.org/) framework.
 
-[__Changelog__](https://github.com/rm-code/logivi/wiki/Changelog) | [__Source__](https://github.com/rm-code/logivi) | [__Commits__](https://github.com/rm-code/logivi/commits/develop) | [__Bug Tracker__](https://github.com/rm-code/logivi/issues) | [__Releases__](https://github.com/rm-code/logivi/releases)
+[__Changelog__](https://github.com/rm-code/logivi/wiki/Changelog) | [__Source__](https://github.com/rm-code/logivi) | [__Commits__](https://github.com/rm-code/logivi/commits/develop) | [__Issues & Suggestions__](https://github.com/rm-code/logivi/issues) | [__Releases__](https://github.com/rm-code/logivi/releases)
 
 ---
 
