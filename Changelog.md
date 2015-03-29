@@ -8,9 +8,10 @@
 - Added option to set a background color in the configuration file
 - Added option for setting a resolution in the configuration file
 - Added possibility use local images as avatars
-- Added a basic force-directed layout which uses a spring force to attract the nodes to the center of the screen and a repulsion force to separate them from each other 
 - Added counter for the total amount of files
 - Added SpriteBatch to draw file sprites
+- Added higher quality file sprites
+- Added a proper force directed layout which uses attraction and repulsion forces between all nodes of the graph
 
 ### Removals
 
@@ -18,10 +19,10 @@
 
 ### Fixes
 
-- Fixed #5 - Increased buffer size
-- Fixed #3 - Files which use multiple full stops are logged correctly now
-- Fixed #2 - Catch error when trying to access an invalid file
-- Closed #1 - Removed box2d remnants
+- Fixed #B5 - Increased buffer size
+- Fixed #B3 - Files which use multiple full stops are logged correctly now
+- Fixed #B2 - Catch error when trying to access an invalid file
+- Closed #B1 - Removed box2d remnants
 
 ### Other Changes
 
@@ -29,7 +30,7 @@
 	- The graph is structured and handled completely different than before with files, folder nodes and edges being independent from each other
 	- Gets rid of a lot of issues like edges overlaying other nodes
 	- The arrangement of files around folder nodes is no longer updated every frame 
-	- Major improvements in memory usage, performance and garbage production (managed to open a large repository without any crash and a steady performance of about 30 FPS)
+	- Major improvements in memory usage, performance and garbage production
 - Updated log reader to separate commits based on the author tag instead of looking for the "special" logivi_commit tag (which was pretty useless anyway)
 - Updated log reader to digest unix timestamps and transform them into human readable dates
 - Updated arrangement of file nodes to make them fill up the empty space where the folder nodes used to be
@@ -40,6 +41,7 @@
 - Debug information is hidden by default, but can be toggled via the F1-Key
 - Repositioned file list
 - Reduce memory usage by storing date as a string instead of as a table
+- Extended debug information
 
 ---
 # Version [0052](https://bitbucket.org/rmcode/logivi/commits/5e8dd3a83e0c) - 18th Jan. 2015
