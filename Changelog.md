@@ -12,18 +12,16 @@
 - Added SpriteBatch to draw file sprites
 - Added higher quality file sprites
 - Added a proper force directed layout which uses attraction and repulsion forces between all nodes of the graph
-- Added manual camera controls (Closes #1)
+- Added manual camera controls (Closes [#1](https://github.com/rm-code/logivi/issues/1))
 
 ### Removals
 
 - Removed folder node sprites, which were located at the center of each folder node
 
 ### Fixes
-
-- Fixed #B5 - Increased buffer size
-- Fixed #B3 - Files which use multiple full stops are logged correctly now
-- Fixed #B2 - Catch error when trying to access an invalid file
-- Closed #B1 - Removed box2d remnants
+- Fixed [#3](https://github.com/rm-code/logivi/commit/0060125b03ceb5c31d57a4bed4cadeaf98140785) (From Bitbucket) - Files which use multiple full stops are logged correctly now
+- Fixed [#2](https://github.com/rm-code/logivi/commit/a7ebb57bd77c5355fc92233be0633ad012a24dba) (From Bitbucket) - Catch error when trying to access an invalid file
+- Closed [#1](https://github.com/rm-code/logivi/commit/7dcee77a168b1267ec6b8d0abce9a3eb8c714583) (From Bitbucket) - Removed box2d remnants
 
 ### Other Changes
 
