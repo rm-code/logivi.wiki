@@ -1,0 +1,62 @@
+# Version 0xxx - unreleased
+
+### Additions
+
+- Added debug information about the user's system and supported features of the LÖVE framework which will be printed to the console
+- Added configuration file reader which will contain all options for LoGiVi
+	- This means we can get rid of the _aliases_ and _avatars_ files since they now are bundled in the config file
+- Added option to set a background color in the configuration file
+- Added option for setting a resolution in the configuration file
+- Added possibility use local images as avatars
+- Added a basic force-directed layout which uses a spring force to attract the nodes to the center of the screen and a repulsion force to separate them from each other 
+- Added counter for the total amount of files
+- Added SpriteBatch to draw file sprites
+
+### Removals
+
+- Removed folder node sprites, which were located at the center of each folder node
+
+### Fixes
+
+- Fixed #5 - Increased buffer size
+- Fixed #3 - Files which use multiple full stops are logged correctly now
+- Fixed #2 - Catch error when trying to access an invalid file
+- Closed #1 - Removed box2d remnants
+
+### Other Changes
+
+- Rewrote most of the graph system
+	- The graph is structured and handled completely different than before with files, folder nodes and edges being independent from each other
+	- Gets rid of a lot of issues like edges overlaying other nodes
+	- The arrangement of files around folder nodes is no longer updated every frame 
+	- Major improvements in memory usage, performance and garbage production (managed to open a large repository without any crash and a steady performance of about 30 FPS)
+- Updated log reader to separate commits based on the author tag instead of looking for the "special" logivi_commit tag (which was pretty useless anyway)
+- Updated log reader to digest unix timestamps and transform them into human readable dates
+- Updated arrangement of file nodes to make them fill up the empty space where the folder nodes used to be
+- Updated AuthorManager to write user avatars to a subfolder in the save-directory
+- Authors circle the node instead of moving around randomly
+- Authors are logged based on their email addresses _and_ their nicknames
+- Update FileManager to ignore the case of a file extension
+- Debug information is hidden by default, but can be toggled via the F1-Key
+- Repositioned file list
+- Reduce memory usage by storing date as a string instead of as a table
+
+---
+# Version [0052](https://bitbucket.org/rmcode/logivi/commits/5e8dd3a83e0c) - 18th Jan. 2015
+
+### Additions
+
+- Added (rudimentary) Force-Directed Graph which - visualises the files and folders of a git repository at a given point in time
+	- Files are represented as evenly distributed leaves around their parent folder node 
+		- Depending on the amount of files in one folder new folders will be created automatically)
+		- Modified files are coloured red and fade back to their original color over time
+	- Folders are represented as single green dots (this will be changed in one of the next releases) and are connected by lines
+- Added list of all authors contributing to the project
+- Added list of all file extensions found in the project
+- Added colouring of file nodes based on their file extensions
+- Added camera which keeps tracking the generated graph automatically
+- Added floating authors
+	- Authors will show links to the files they currently edit
+	- Authors can be assigned an alias
+	- Authors can be assigned an avatar (grabbed online)
+- Added warning message if no log file can be found
