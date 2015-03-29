@@ -12,6 +12,7 @@
 - Added SpriteBatch to draw file sprites
 - Added higher quality file sprites
 - Added a proper force directed layout which uses attraction and repulsion forces between all nodes of the graph
+- Added manual camera controls (Closes #1)
 
 ### Removals
 
