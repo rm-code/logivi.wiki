@@ -1,4 +1,4 @@
-# Version 0xxx - unreleased
+# Version 0104 - 30/03/2015
 
 ### Additions
 
@@ -43,7 +43,7 @@
 - Extended debug information
 
 ---
-# Version [0052](https://bitbucket.org/rmcode/logivi/commits/5e8dd3a83e0c) - 18th Jan. 2015
+# Version 0052 - 18th Jan. 2015
 
 ### Additions
 
