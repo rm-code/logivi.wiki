@@ -1,5 +1,10 @@
-# Version 0104 - 30/03/2015
+# Version 0xxx - unreleased
+### Fixes
+- Fixed [#2](https://github.com/rm-code/logivi/issues/2) - Edges are removed correctly when a node is killed
 
+---
+
+# Version 0104 - 30/03/2015
 ### Additions
 
 - Added debug information about the user's system and supported features of the LÖVE framework which will be printed to the console
@@ -43,8 +48,8 @@
 - Extended debug information
 
 ---
-# Version 0052 - 18/01/2015
 
+# Version 0052 - 18/01/2015
 ### Additions
 
 - Added (rudimentary) Force-Directed Graph which - visualises the files and folders of a git repository at a given point in time
