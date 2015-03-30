@@ -1,4 +1,4 @@
-# Options
+# Configuration File
 Several different options can be set in the config.lua file which will be created in the save directory of LoGiVi (the same one in which you have to place the git logs).
 
 ## Using aliases
@@ -29,6 +29,16 @@ avatars = {
 If the url points to a web address, LoGiVi will attempt to download the image and use it as an avatar. If the url points to a local image (path has to be relative to the folder in which the config file is located) LoGiVi will try to load it.
 
 If no avatar is set for a user, or the loading of an avatar has failed a default avatar will be used.
+
+## Options
+### backgroundColor
+This field takes a table with RGB values which is then used as a background color in LoGiVi.
+
+### removeTmpFiles
+Determines wether or not to remove any created temporary files (like downloaded avatars).
+
+### screenWidth & screenHeight
+These fields determine the window size.
 
 ## Default file
 This is the default file which will be created the first time LoGiVi is run or when no config file can be found.
