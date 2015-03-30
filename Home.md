@@ -32,6 +32,8 @@ For more information check the [LÖVE wiki](https://love2d.org/wiki/love.filesys
 
 As soon as the file is in the correct folder you can start LoGiVi and watch as it creates a visual representation of your git repository.
 
+# Options
+A [configuration file](https://github.com/rm-code/logivi/wiki/Options) can be used to change the way LoGiVi behaves.
 # License
 
 Copyright (C) 2014 - 2015 by Robert Machmer                                                     
