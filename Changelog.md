@@ -1,6 +1,15 @@
 # Version 0xxx - unreleased
+### Additions
+- Added more options to the logivi config file
+
 ### Fixes
+- Fixed [#7](https://github.com/rm-code/logivi/issues/7) - Parents are removed correctly if they became empty after their last child had been removed
+- Fixed [#6](https://github.com/rm-code/logivi/issues/6) - Avatars no longer rotate with the camera
 - Fixed [#2](https://github.com/rm-code/logivi/issues/2) - Edges are removed correctly when a node is killed
+
+### Other changes
+- Updated message box when no git log is found and added a button to directly open the logivi wiki
+- Improved graph layout by tweaking the mass calculation and charge of each node (edges should now be shorter which reduces the total size of the graph)
 
 ---
 
