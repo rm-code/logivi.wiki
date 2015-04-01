@@ -5,6 +5,7 @@
 - Added keybindings for camera controls to the config file
 - Added option to hide commit authors in the config file
 - Added keybinding to hide / unhide commit authors while LoGiVi is running
+- Added option to set the speed at which commits are loaded in the config file
 
 ### Fixes
 - Fixed [#9](https://github.com/rm-code/logivi/issues/9) - Use radius of a node in mass calculation to make sure small nodes get pushed away far enough from bigger nodes
