@@ -21,6 +21,7 @@
 - Updated message box when no git log is found and added a button to directly open the logivi wiki
 - Improved graph layout by tweaking the mass calculation and charge of each node (edges should now be shorter which reduces the total size of the graph)
 - Increased width of the graph's edges
+- Replaced old movement code for authors with physical based approach (Closes [#5](https://github.com/rm-code/logivi/issues/5))
 
 ---
 
