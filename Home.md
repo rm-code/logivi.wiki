@@ -28,7 +28,7 @@ When you run LoGiVi for the first time it will automatically open the folder in 
 - Linux: $XDG_DATA_HOME/love/ or ~/.local/share/love/rmcode_logivi
 - Mac: /Users/user/Library/Application Support/LOVE/rmcode_logivi
 
-For more information check the [LÖVE wiki](https://love2d.org/wiki/love.filesystem).
+For more information about the filesystem check the [LÖVE wiki](https://love2d.org/wiki/love.filesystem).
 
 As soon as the file is in the correct folder you can start LoGiVi and watch as it creates a visual representation of your git repository.
 
