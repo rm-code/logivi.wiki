@@ -7,6 +7,8 @@
 - Added keybinding to hide / unhide commit authors while LoGiVi is running
 - Added option to set the speed at which commits are loaded in the config file
 - Added option to set the width of the graph's edges in the config file
+- Added option to set visibility of the file panel in the config file.
+- Added keybinding to hide / unhide the file panel while LoGiVi is running
 
 ### Fixes
 - Fixed [#9](https://github.com/rm-code/logivi/issues/9) - Use radius of a node in mass calculation to make sure small nodes get pushed away far enough from bigger nodes
