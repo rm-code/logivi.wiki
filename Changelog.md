@@ -6,6 +6,7 @@
 - Added option to hide commit authors in the config file
 - Added keybinding to hide / unhide commit authors while LoGiVi is running
 - Added option to set the speed at which commits are loaded in the config file
+- Added option to set the width of the graph's edges in the config file
 
 ### Fixes
 - Fixed [#9](https://github.com/rm-code/logivi/issues/9) - Use radius of a node in mass calculation to make sure small nodes get pushed away far enough from bigger nodes
@@ -17,6 +18,7 @@
 ### Other changes
 - Updated message box when no git log is found and added a button to directly open the logivi wiki
 - Improved graph layout by tweaking the mass calculation and charge of each node (edges should now be shorter which reduces the total size of the graph)
+- Increased width of the graph's edges
 
 ---
 
