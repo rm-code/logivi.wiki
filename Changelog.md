@@ -1,4 +1,4 @@
-# Version 0xxx - unreleased
+# Version 0142 - 01/04/2015
 ### Additions
 - Added more options to the logivi config file
 - Added ui panel which can be moved, resized and scrolled which now contains the file list
@@ -9,6 +9,7 @@
 - Added option to set the width of the graph's edges in the config file
 - Added option to set visibility of the file panel in the config file.
 - Added keybinding to hide / unhide the file panel while LoGiVi is running
+- Added labels which are drawn next to their respective node
 
 ### Fixes
 - Fixed [#9](https://github.com/rm-code/logivi/issues/9) - Use radius of a node in mass calculation to make sure small nodes get pushed away far enough from bigger nodes
