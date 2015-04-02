@@ -1,3 +1,12 @@
+# Version 0xxx - unreleased
+### Additions
+- Added option to set the visibility of folder labels in the config file
+- Added keybinding to hide / unhide folder labels while LoGiVi is running
+
+### Other Changes
+- Labels now use the folder's name instead of its path
+
+
 # Version 0142 - 01/04/2015
 ### Additions
 - Added more options to the logivi config file
@@ -7,7 +16,7 @@
 - Added keybinding to hide / unhide commit authors while LoGiVi is running
 - Added option to set the speed at which commits are loaded in the config file
 - Added option to set the width of the graph's edges in the config file
-- Added option to set visibility of the file panel in the config file.
+- Added option to set visibility of the file panel in the config file
 - Added keybinding to hide / unhide the file panel while LoGiVi is running
 - Added labels which are drawn next to their respective node
 
@@ -18,7 +27,7 @@
 - Fixed [#6](https://github.com/rm-code/logivi/issues/6) - Avatars no longer rotate with the camera
 - Fixed [#2](https://github.com/rm-code/logivi/issues/2) - Edges are removed correctly when a node is killed
 
-### Other changes
+### Other Changes
 - Updated message box when no git log is found and added a button to directly open the logivi wiki
 - Improved graph layout by tweaking the mass calculation and charge of each node (edges should now be shorter which reduces the total size of the graph)
 - Increased width of the graph's edges
