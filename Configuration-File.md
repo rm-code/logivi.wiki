@@ -31,14 +31,32 @@ If the url points to a web address, LoGiVi will attempt to download the image an
 If no avatar is set for a user, or the loading of an avatar has failed a default avatar will be used.
 
 ## Options
-### backgroundColor
+#### showFileList
+Determines wether the file overview should be visible or not.
+
+#### showAuthors
+Determines wether authors should be visible or not.
+
+#### showLabels
+Determines wether folder names should be visible or not.
+
+#### commitDelay
+This is the amount of time LoGiVi should wait before loading a new commit.
+
+#### edgeWidth
+The width of edges between nodes.
+
+#### backgroundColor
 This field takes a table with RGB values which is then used as a background color in LoGiVi.
 
-### removeTmpFiles
+#### removeTmpFiles
 Determines wether or not to remove any created temporary files (like downloaded avatars).
 
-### screenWidth & screenHeight
+#### screenWidth & screenHeight
 These fields determine the window size.
+
+#### fullscreen
+Wether to run LoGiVi in fullscreen mode or not.
 
 ## Default file
 This is the default file which will be created the first time LoGiVi is run or when no config file can be found.
