@@ -1,4 +1,5 @@
 # Version 0xxx - unreleased
+
 ### Additions
 - Added option to set the visibility of folder labels in the config file
 - Added keybinding to hide / unhide folder labels while LoGiVi is running
@@ -6,8 +7,10 @@
 ### Other Changes
 - Labels now use the folder's name instead of its path
 
+---
 
 # Version 0142 - 01/04/2015
+
 ### Additions
 - Added more options to the logivi config file
 - Added ui panel which can be moved, resized and scrolled which now contains the file list
@@ -36,8 +39,8 @@
 ---
 
 # Version 0104 - 30/03/2015
-### Additions
 
+### Additions
 - Added debug information about the user's system and supported features of the LÖVE framework which will be printed to the console
 - Added configuration file reader which will contain all options for LoGiVi
 	- This means we can get rid of the _aliases_ and _avatars_ files since they now are bundled in the config file
@@ -51,7 +54,6 @@
 - Added manual camera controls (Closes [#1](https://github.com/rm-code/logivi/issues/1))
 
 ### Removals
-
 - Removed folder node sprites, which were located at the center of each folder node
 
 ### Fixes
@@ -60,7 +62,6 @@
 - Closed [#1](https://github.com/rm-code/logivi/commit/7dcee77a168b1267ec6b8d0abce9a3eb8c714583) (From Bitbucket) - Removed box2d remnants
 
 ### Other Changes
-
 - Rewrote most of the graph system
 	- The graph is structured and handled completely different than before with files, folder nodes and edges being independent from each other
 	- Gets rid of a lot of issues like edges overlaying other nodes
@@ -81,8 +82,8 @@
 ---
 
 # Version 0052 - 18/01/2015
-### Additions
 
+### Additions
 - Added (rudimentary) Force-Directed Graph which - visualises the files and folders of a git repository at a given point in time
 	- Files are represented as evenly distributed leaves around their parent folder node 
 		- Depending on the amount of files in one folder new folders will be created automatically)
