@@ -4,14 +4,6 @@ LoGiVi is a git-repository visualisation tool inspired by [Gource](https://code.
 
 ---
 
-# Planned Features
-- Better placement of nodes and resolving of overlapping nodes
-- Timeline to pick a specific time in the repository history
-- Generate the log file from within LoGiVi
-- Shaders for better visuals
-- Optimisation to work better with bigger repositories
-- ... and more
-
 # Instructions
 LoGiVi can't read from a .git repository directly ([yet](https://github.com/rm-code/logivi/issues/3)). Instead you will have to create a git-log which needs to have a specific format. Please use this command to create the file:
 
