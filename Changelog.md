@@ -2,10 +2,16 @@
 
 ### Additions
 - Added option to set the visibility of folder labels in the config file
-- Added keybinding to hide / unhide folder labels while LoGiVi is running
+- Added keybinding for hiding / unhiding folder labels while LoGiVi is running
+- Added keybinding for pausing the automatic commit loading
+- Added keybinding for manually loading the next commit
+- Added keybinding for manually loading the previous commit
+- Added keybinding for rewersing the graph creation (will run back until it reaches the first commit)
+- Added keybinding for toggling fullscreen mode
 
 ### Other Changes
 - Labels now use the folder's name instead of its path
+- Config is now set to use the fullscreen mode by default
 
 ---
 
