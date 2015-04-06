@@ -1,6 +1,21 @@
 # Configuration File
 Several different options can be set in the config.lua file which will be created in the save directory of LoGiVi (the same one in which you have to place the git logs).
 
+## Table of contents
+- [Using aliases](#using-aliases)
+- [Using avatars](#using-avatars)
+- [Options](#Options)
+	- [showFileList](#showFileList)
+	- [showAuthors](#showAuthors)
+	- [showLabels](#showLabels)
+	- [commitDelay](#commitDelay)
+	- [edgeWidth](#edgeWidth)
+	- [backgroundColor](#backgroundColor)
+	- [removeTmpFiles](#removeTmpFiles)
+	- [screenWidth & screenHeight](#screenWidth-&-screenHeight)
+	- [fullscreen](#fullscreen)
+- [Default file](#Default-file)
+
 ## Using aliases
 LoGiVi allows you to specify aliases for authors. This means that the author will be listed under a different name than in the git repository.
 
