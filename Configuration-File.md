@@ -12,7 +12,7 @@ Several different options can be set in the config.lua file which will be create
 	- [edgeWidth](#edgewidth)
 	- [backgroundColor](#backgroundcolor)
 	- [removeTmpFiles](#removetmpfiles)
-	- [screenWidth & screenHeight](#screenwidth-&-screenheight)
+	- [screenWidth & screenHeight](#screenwidth--screenheight)
 	- [fullscreen](#fullscreen)
 - [Default file](#default-file)
 
