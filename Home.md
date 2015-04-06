@@ -2,6 +2,7 @@ LoGiVi is a git-repository visualisation tool inspired by [Gource](https://code.
 
 [__Changelog__](https://github.com/rm-code/logivi/wiki/Changelog) | [__Source__](https://github.com/rm-code/logivi) | [__Commits__](https://github.com/rm-code/logivi/commits/develop) | [__Issues & Suggestions__](https://github.com/rm-code/logivi/issues) | [__Releases__](https://github.com/rm-code/logivi/releases)
 
+![Example Visualization](https://github.com/rm-code/logivi/wiki/media/logivi_0183.gif)
 ---
 
 # Instructions
