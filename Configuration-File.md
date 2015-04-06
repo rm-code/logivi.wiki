@@ -4,17 +4,17 @@ Several different options can be set in the config.lua file which will be create
 ## Table of contents
 - [Using aliases](#using-aliases)
 - [Using avatars](#using-avatars)
-- [Options](#Options)
-	- [showFileList](#showFileList)
-	- [showAuthors](#showAuthors)
-	- [showLabels](#showLabels)
-	- [commitDelay](#commitDelay)
-	- [edgeWidth](#edgeWidth)
-	- [backgroundColor](#backgroundColor)
-	- [removeTmpFiles](#removeTmpFiles)
-	- [screenWidth & screenHeight](#screenWidth-&-screenHeight)
+- [Options](#options)
+	- [showFileList](#showfilelist)
+	- [showAuthors](#showauthors)
+	- [showLabels](#showlabels)
+	- [commitDelay](#commitdelay)
+	- [edgeWidth](#edgewidth)
+	- [backgroundColor](#backgroundcolor)
+	- [removeTmpFiles](#removetmpfiles)
+	- [screenWidth & screenHeight](#screenwidth-&-screenheight)
 	- [fullscreen](#fullscreen)
-- [Default file](#Default-file)
+- [Default file](#default-file)
 
 ## Using aliases
 LoGiVi allows you to specify aliases for authors. This means that the author will be listed under a different name than in the git repository.
