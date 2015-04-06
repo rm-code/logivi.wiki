@@ -8,10 +8,19 @@
 - Added keybinding for manually loading the previous commit
 - Added keybinding for rewersing the graph creation (will run back until it reaches the first commit)
 - Added keybinding for toggling fullscreen mode
+- Added a very simple timeline which shows the date of the current commit and a small progression bar to indicate the position of the current date versus the total amount of commits
+- Added option to the config file which makes the visualisation start at the end of the git log (so it starts with the newest commit and moves towards the oldest)
+- Added option to disable autoplay in the config file
+
+### Fixes
+- Fixed [#15](https://github.com/rm-code/logivi/issues/15) - Files no longer overlap folder labels
+- Fixed [#13](https://github.com/rm-code/logivi/issues/13) - Links between authors and files will fade after a certain period of inactivity
 
 ### Other Changes
 - Labels now use the folder's name instead of its path
 - Config is now set to use the fullscreen mode by default
+- Increased width of the "beam" between authors and files
+- Files list is now sorted by the amount of files of the same extension (Closes [#14](https://github.com/rm-code/logivi/issues/14))
 
 ---
 
