@@ -8,7 +8,10 @@
 - Added keybinding for manually loading the previous commit
 - Added keybinding for rewersing the graph creation (will run back until it reaches the first commit)
 - Added keybinding for toggling fullscreen mode
-- Added a very simple timeline which shows the date of the current commit and a small progression bar to indicate the position of the current date versus the total amount of commits
+- Added a timeline 
+	- Indicates the current position of the log compared to the total commit history and shows the date of the currently indexed commit
+	- Allows the user to quickly jump around in time (forward and backwards) while still rendering the full graph (Closes [#10](https://github.com/rm-code/logivi/issues/10))
+	- Can be hidden via keybinding or in the config file
 - Added option to the config file which makes the visualisation start at the end of the git log (so it starts with the newest commit and moves towards the oldest)
 - Added option to disable autoplay in the config file
 
