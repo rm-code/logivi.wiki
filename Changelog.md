@@ -24,6 +24,7 @@
 - Config is now set to use the fullscreen mode by default
 - Increased width of the "beam" between authors and files
 - Files list is now sorted by the amount of files of the same extension (Closes [#14](https://github.com/rm-code/logivi/issues/14))
+- Files now are marked with different colors depending on the applied git modifier (addition = green, modification = orange, deletion = red)
 
 ---
 
