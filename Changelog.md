@@ -16,6 +16,7 @@
 - Added option to disable autoplay in the config file
 
 ### Fixes
+- Fixed [#18](https://github.com/rm-code/logivi/issues/18) - Prevents crash when no git log is found
 - Fixed [#15](https://github.com/rm-code/logivi/issues/15) - Files no longer overlap folder labels
 - Fixed [#13](https://github.com/rm-code/logivi/issues/13) - Links between authors and files will fade after a certain period of inactivity
 
