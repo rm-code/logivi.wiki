@@ -1,4 +1,4 @@
-# Version 0xxx - unreleased
+# Version 0204 - 10/04/2015
 
 ### Additions
 - Added option to set the visibility of folder labels in the config file
