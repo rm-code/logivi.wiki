@@ -1,3 +1,17 @@
+# Version 0xxx - unreleased
+### Additions
+- Added keybinding for easy exiting
+- Added selection screen
+	- LoGiVi can keep track of multiple git logs
+	- User can select which log to visualize on the selections screen
+	- User can use "exit"-key to return to the selection screen
+	- Log-selection list is scrollable with the mouse wheel
+- Added example log which will be written to the save directory
+	
+### Fixes
+- Fixed [#20](https://github.com/rm-code/logivi/issues/20) - Center the screen when it is resized in the config
+- Fixed [#19](https://github.com/rm-code/logivi/issues/19) - Allow multiple key bindings
+
 # Version 0204 - 10/04/2015
 
 ### Additions
