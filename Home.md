@@ -1,4 +1,4 @@
-LoGiVi is a git-repository visualisation tool inspired by [Gource](https://code.google.com/p/gource/). It was written from scratch using [Lua](http://www.lua.org/) and the [LÖVE](https://love2d.org/) framework.
+LoGiVi is a git-repository visualisation tool inspired by [Gource](https://code.google.com/p/gource/) and __currently in development__. It was written from scratch using [Lua](http://www.lua.org/) and the [LÖVE](https://love2d.org/) framework.
 
 [__Changelog__](https://github.com/rm-code/logivi/wiki/Changelog) | [__Source__](https://github.com/rm-code/logivi) | [__Commits__](https://github.com/rm-code/logivi/commits/develop) | [__Issues & Suggestions__](https://github.com/rm-code/logivi/issues) | [__Releases__](https://github.com/rm-code/logivi/releases)
 
@@ -8,18 +8,31 @@ LoGiVi is a git-repository visualisation tool inspired by [Gource](https://code.
 # Instructions
 LoGiVi can't read from a .git repository directly ([yet](https://github.com/rm-code/logivi/issues/3)). Instead you will have to create a git-log which needs to have a specific format. Please use this command to create the file:
 
-```bash
+```
+git log --reverse --numstat --pretty=format:"info: %an|%ae|%ct" --name-status --no-merges > log.txt
+```
+If you are using an older version of LoGiVi will have to use different commands:
+
+- 0204 and earlier
+```
 git log --reverse --numstat --pretty=format:"author: %an|%ae%ndate: %ct%n" --name-status --no-merges > log.txt
+```
+- 0052 and earlier
+```
+git log --reverse --no-merges --date=iso --pretty=format:"logivi_commit%nauthor: %an%ndate: %at%n" --name-status > log.txt
 ```
 
 This will create a log file in the same directory as the .git repository (If you want to write the log to a different location add its path after the '>' in the command above).
 
-When you run LoGiVi for the first time it will automatically open the folder in which you need to place the log. Depending on your operating system this can be one of the following locations:
+When you run LoGiVi for the first time it will automatically open the folder in which you need to place the log. There also should be an example project. Make sure you place the log file in a subfolder in the 'logs' directory so it looks like this:
 
-- Windows XP: C:\Documents and Settings\user\Application Data\LOVE\rmcode_logivi
-- Windows Vista and 7: C:\Users\user\AppData\Roaming\LOVE\rmcode_logivi
-- Linux: $XDG_DATA_HOME/love/ or ~/.local/share/love/rmcode_logivi
-- Mac: /Users/user/Library/Application Support/LOVE/rmcode_logivi
+```
+rmcode_LoGiVi/logs/yourfolder/log.txt
+``` 
+NOTE: In version 0204 and earlier you had to place the log.txt directly into the save directory:
+```
+rmcode_LoGiVi/log.txt
+``` 
 
 For more information about the filesystem check the [LÖVE wiki](https://love2d.org/wiki/love.filesystem).
 
