@@ -6,11 +6,32 @@
 	- User can select which log to visualize on the selections screen
 	- User can use "exit"-key to return to the selection screen
 	- Log-selection list is scrollable with the mouse wheel
-- Added example log which will be written to the save directory
+	- Added watch button which takes the user to the visualization of the selected log
+- Added example log which will be written to the save directory if no logs are found
+- Added option to specify a custom color for a file extension in the config file
+- Git logs can now be created from within LoGiVi (Closes [#3](https://github.com/rm-code/logivi/issues/3))
+	- The user can specify the path to a local repository in the config file
+	- LoGiVi will automatically create a log and load this repository on start
+	- Information about the repository will be automatically written to the project folder (first commit, latest commit, total number of commits)
+		- This currently doesn't work on Windows (See [#28](https://github.com/rm-code/logivi/issues/28))
+		- Information is displayed on the info panel
+	- Added a refresh button to the SelectionScreen's info panel, which can be used to update the selected log
+- Added function to sort files based on their extension while placing them around their folder node (Closes [#22](https://github.com/rm-code/logivi/issues/22))
 	
 ### Fixes
+- Fixed [#30](https://github.com/rm-code/logivi/issues/30) - Ignore files when no changes were applied
+- Fixed [#29](https://github.com/rm-code/logivi/issues/29) - Reset the FileManager when MainScreen is closed
+- Fixed [#27](https://github.com/rm-code/logivi/issues/27) - Replace escape characters in the path to a repository
+- Fixed [#23](https://github.com/rm-code/logivi/issues/23) - Increase speed at which example is written to the harddrive
 - Fixed [#20](https://github.com/rm-code/logivi/issues/20) - Center the screen when it is resized in the config
 - Fixed [#19](https://github.com/rm-code/logivi/issues/19) - Allow multiple key bindings
+- Fixed crash when the file list wasn't updated after creating the example
+
+### Other Changes
+- Updated the warning message which is displayed when no logs are found
+- Logs are now located in the 'logs' subfolder in the save directory of LoGiVi
+- Reduced time before authors start fading
+- Config file now uses a custom format based on ini-files
 
 # Version 0204 - 10/04/2015
 
