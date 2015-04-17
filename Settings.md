@@ -3,6 +3,8 @@ The _settings.cfg_ file will be created automatically when you run LoGiVi for th
 
 ## Table of contents
 - [Format](#format)
+- [Key Bindings](#key-bindings)
+- [Default File](#default-file)
 
 ## Format
 The file format is based on the [INI-Format](http://en.wikipedia.org/wiki/INI_file). It divides the config file in different sections and uses _key = value_ lines for the different settings.
@@ -42,4 +44,72 @@ Some keys allow multiple values (i.e. colors or keybindings). Multiple values ar
 backgroundColor = 50, 50, 50
 ```
 
-... __TODO__
+## Key Bindings
+In the key binding section you can assign custom keys to certain commands. Each command can have more than one keys.
+
+
+
+## Default File
+This is the current default config file.
+
+```
+; -------------------------------
+; LoGiVi - Configuration File
+; -------------------------------
+
+[aliases]
+; email = author
+
+[avatars]
+; author = urlToAvatar
+
+[colors]
+; .lua = 255, 0, 0
+
+[repositories]
+; project = path/to/repository
+
+[options]
+mode = default
+autoplay = true
+showFileList = true
+showAuthors = true
+showLabels = true
+showTimeline = true
+commitDelay = 0.2
+edgeWidth = 5
+backgroundColor = 0, 0, 0
+removeTmpFiles = false
+screenWidth = 0
+screenHeight = 0
+fullscreen = true
+fullscreenType = desktop
+vsync = true
+msaa = 0
+display = 1
+
+[keyBindings]
+camera_n = w
+camera_w = a
+camera_s = s
+camera_e = d
+camera_rotateL = q
+camera_rotateR = e
+camera_zoomIn  = +, up
+camera_zoomOut = -, down
+
+toggleAuthors  = 1
+toggleFileList = 2
+toggleLabels   = 3
+toggleTimeline = 4
+
+toggleSimulation = space
+toggleRewind     = backspace
+loadNextCommit   = right
+loadPrevCommit   = left
+
+toggleFullscreen = f
+
+exit = escape
+
+```
