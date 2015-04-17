@@ -1,4 +1,4 @@
-# Version 0xxx - unreleased
+# Unreleased
 ### Additions
 - Added keybinding for easy exiting
 - Added selection screen
