@@ -1,4 +1,4 @@
-# Unreleased
+# Version .... Unreleased
 ### Additions
 - Added keybinding for easy exiting
 - Added selection screen
@@ -34,7 +34,7 @@
 - Reduced time before authors start fading
 - Config file now uses a custom format based on ini-files
 
-# Version 0204 - 10/04/2015
+# Version 0204 - 2015/04/10
 
 ### Additions
 - Added option to set the visibility of folder labels in the config file
@@ -65,7 +65,7 @@
 
 ---
 
-# Version 0142 - 01/04/2015
+# Version 0142 - 2015/04/01
 
 ### Additions
 - Added more options to the logivi config file
@@ -94,7 +94,7 @@
 
 ---
 
-# Version 0104 - 30/03/2015
+# Version 0104 - 2015/03/30
 
 ### Additions
 - Added debug information about the user's system and supported features of the LÖVE framework which will be printed to the console
@@ -137,7 +137,7 @@
 
 ---
 
-# Version 0052 - 18/01/2015
+# Version 0052 - 2015/01/18
 
 ### Additions
 - Added (rudimentary) Force-Directed Graph which - visualises the files and folders of a git repository at a given point in time
