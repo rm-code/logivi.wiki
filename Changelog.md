@@ -1,4 +1,5 @@
-# Version .... Unreleased
+# Version 0312 - 2015/04/20
+
 ### Additions
 - Added keybinding for easy exiting
 - Added selection screen
@@ -17,8 +18,15 @@
 		- Information is displayed on the info panel
 	- Added a refresh button to the SelectionScreen's info panel, which can be used to update the selected log
 - Added function to sort files based on their extension while placing them around their folder node (Closes [#22](https://github.com/rm-code/logivi/issues/22))
-	
+- Added button to SelectionScreen which opens the save directory
+- Added tooltips
+- Added custom colors for links between authors and files
+- Added new high quality sprites (Closes [#17](https://github.com/rm-code/logivi/issues/17))
+- Added config file validation after it has been loaded (Closes [#26](https://github.com/rm-code/logivi/issues/26))
+
 ### Fixes
+- Fixed [#33](https://github.com/rm-code/logivi/issues/33) - Ignore lines in config file which aren't formatted correctly 
+- Fixed [#32](https://github.com/rm-code/logivi/issues/32) - Resize Timeline when MainScreen is resized
 - Fixed [#31](https://github.com/rm-code/logivi/issues/31) - Directly pass the repository's path to the git command
 - Fixed [#30](https://github.com/rm-code/logivi/issues/30) - Ignore files when no changes were applied
 - Fixed [#29](https://github.com/rm-code/logivi/issues/29) - Reset the FileManager when MainScreen is closed
@@ -26,6 +34,7 @@
 - Fixed [#23](https://github.com/rm-code/logivi/issues/23) - Increase speed at which example is written to the harddrive
 - Fixed [#20](https://github.com/rm-code/logivi/issues/20) - Center the screen when it is resized in the config
 - Fixed [#19](https://github.com/rm-code/logivi/issues/19) - Allow multiple key bindings
+- Fixed [#5](https://github.com/rm-code/logivi/issues/5) - Improve author movement
 - Fixed crash when the file list wasn't updated after creating the example
 
 ### Other Changes
