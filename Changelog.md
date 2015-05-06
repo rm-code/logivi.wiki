@@ -1,3 +1,22 @@
+# unreleased
+
+### Additions
+- Added author names below their avatars
+- Added project-specific settings like aliases and avatars (Closes [#34](https://github.com/rm-code/logivi/issues/34)
+
+### Fixes
+- Fixed [#37](https://github.com/rm-code/logivi/issues/37) - Limit the scroll area of the file panel
+- Fixed [#36](https://github.com/rm-code/logivi/issues/36) - Deactivate file panel when it is hidden
+- Fixed [#24](https://github.com/rm-code/logivi/issues/24) - Use io.popen instead of os.execute to check for git
+
+### Removals
+- Removed tooltips from the selection screen
+
+### Other changes
+- Use custom font for timeline label
+- Correctly center the timeline label
+- Completely overhauled the UI code and layout
+
 # Version 0312 - 2015/04/20
 
 ### Additions
