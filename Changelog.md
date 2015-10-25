@@ -1,4 +1,4 @@
-# unreleased
+# Version 0351 - 2015/08/01
 
 ### Additions
 - Added author names below their avatars
@@ -8,6 +8,8 @@
 - Fixed [#37](https://github.com/rm-code/logivi/issues/37) - Limit the scroll area of the file panel
 - Fixed [#36](https://github.com/rm-code/logivi/issues/36) - Deactivate file panel when it is hidden
 - Fixed [#24](https://github.com/rm-code/logivi/issues/24) - Use io.popen instead of os.execute to check for git
+- Fixed [#16](https://github.com/rm-code/logivi/issues/16) - Adjust timeline for repos with less than 128 commits
+- Fixed timeline label being drawn multiple times each frame
 
 ### Removals
 - Removed tooltips from the selection screen
@@ -16,6 +18,11 @@
 - Use custom font for timeline label
 - Correctly center the timeline label
 - Completely overhauled the UI code and layout
+- Display placeholder string when no git log can be found
+- Changed appearance of the button which opens the save dir
+- Reduce amount of used fonts
+- Timeline is drawn via a spritebatch now
+- Reduce drawcalls by ignoring hidden authors
 
 # Version 0312 - 2015/04/20
 
